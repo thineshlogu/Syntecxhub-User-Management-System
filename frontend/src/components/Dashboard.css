@@ -1,0 +1,180 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #25245c;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 45px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav button,
+.logout-button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar nav button:hover,
+.sidebar nav button.active {
+  background: #6569e8;
+}
+
+.logout-button {
+  margin-top: auto;
+  background: #e74c3c;
+  text-align: center;
+}
+
+.logout-button:hover {
+  background: #c0392b;
+}
+
+/* Main Content */
+.dashboard-main {
+  flex: 1;
+  padding: 40px;
+  min-width: 0;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+  color: #25245c;
+  font-size: 30px;
+}
+
+.dashboard-header p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Welcome Card */
+.welcome-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 35px;
+  border-radius: 15px;
+  margin-bottom: 35px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-card h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.welcome-card p {
+  font-size: 16px;
+}
+
+/* Dashboard Cards */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-card h3 {
+  color: #25245c;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+
+.dashboard-card p {
+  color: #333;
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.dashboard-card span {
+  color: #777;
+  font-size: 14px;
+}
+
+.dashboard-card button {
+  margin-top: 12px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+}
+
+.dashboard-card button:hover {
+  background: #514acb;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .sidebar h2 {
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .logout-button {
+    margin-top: 20px;
+  }
+
+  .dashboard-main {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,200 @@
+/* Main Container */
+.users-container {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.users-header h1 {
+  color: #25245c;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.users-header p {
+  color: #777;
+}
+
+/* Buttons */
+.back-button {
+  background: #25245c;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #4544a0;
+}
+
+/* Message */
+.users-message {
+  padding: 14px;
+  background: #e8f5e9;
+  color: #26743a;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+
+/* Toolbar */
+.users-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.users-toolbar input {
+  flex: 1;
+  min-width: 200px;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.users-toolbar button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.users-toolbar button:hover {
+  background: #514acb;
+}
+
+/* User Form */
+.user-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.user-form h2 {
+  color: #25245c;
+  margin-bottom: 20px;
+}
+
+.user-form label {
+  display: block;
+  margin: 15px 0 7px;
+  font-weight: bold;
+  color: #444;
+}
+
+.user-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.form-actions button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 7px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+}
+
+.form-actions button:last-child {
+  background: #777;
+}
+
+/* Users Table */
+.users-table-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.users-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+.users-table-container th {
+  background: #25245c;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+.users-table-container td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+.users-table-container tr:hover {
+  background: #f7f7ff;
+}
+
+/* Table Action Buttons */
+.users-table-container td button {
+  padding: 8px 13px;
+  margin: 3px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+}
+
+.users-table-container td button:last-child {
+  background: #e74c3c;
+}
+
+.users-table-container td button:hover {
+  opacity: 0.85;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .users-container {
+    padding: 18px;
+  }
+
+  .users-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .users-toolbar {
+    flex-direction: column;
+  }
+
+  .users-toolbar button {
+    width: 100%;
+  }
+}
